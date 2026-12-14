@@ -1,0 +1,10 @@
+# Only source, documentation and tests belong here.
+*
+!/.gitignore
+!/Dossier.swift
+!/launcher.mjs
+!/install.sh
+!/package.sh
+!/test.mjs
+!/README.md
+!/LICENSE
